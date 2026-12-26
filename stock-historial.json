@@ -1,5 +1,32 @@
 [
  {
+  "fecha": "2026-12-26T10:53:03.845Z",
+  "origen": "manual",
+  "archivos": {
+   "STOCK_REPRE": "2026-12-26T10:50:28.100Z",
+   "STOCK_AUTOCENTRO": "2026-12-26T10:49:16.878Z"
+  },
+  "disponibles": 354,
+  "sin_stock": 30,
+  "a_disponible": [],
+  "a_sin_stock": [
+   "UB-80235",
+   "UB-85014-FR",
+   "UC-4906",
+   "UJ-1014D",
+   "UJ-1380B",
+   "UJ-1671B",
+   "UK-39019",
+   "UK-7075",
+   "UK-7096",
+   "UK-7259",
+   "UK-7291",
+   "UK-7535",
+   "UK-7690",
+   "UT-10272B"
+  ]
+ },
+ {
   "fecha": "2026-11-27T10:48:16.870Z",
   "origen": "manual",
   "archivos": {
